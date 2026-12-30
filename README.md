@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="ChatGPT Desktop 2026 logo" width="96"></p>
 <h1 align="center">ChatGPT Desktop 2026</h1>
 <p align="center">OpenAI's Windows app with Chat, Work and Codex in one window: local files and desktop apps, a built-in browser, computer use, plugins and cloud sync</p>
+<p align="center"><b>ChatGPT Desktop 2026 26.1218.14179.0 — free download for Windows 10 and Windows 11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Proprietary-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -157,6 +158,14 @@ On Windows it arrived in Codex in May 2026 and is unavailable in the European Ec
 Both are official OpenAI images. The first is the desktop tile from chatgpt.com/download showing a Work prompt that searches email and produces a leadership brief. The second is the ChatGPT.png capture published on openai.com/codex, showing the Codex view with pinned tasks and a Recents list.
 
 </details>
+
+<details>
+<summary>Where can I download ChatGPT Desktop 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the ChatGPT Desktop 2026 26.1218.14179.0 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: chatgpt desktop 2026 free download, chatgpt desktop 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 

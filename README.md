@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_chatgpt-desktop-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_chatgpt-desktop-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ChatGPT Desktop is OpenAI's Windows application for Chat, Work and Codex. The current package is 26.1218.14179.0, released on 28 December 2026 and added to the winget manifest repository on 29 December 2026. It ships as an MSIX for x64 and arm64, package family name OpenAI.Codex_2p2nqsd0c76g0, with OpenAI as publisher and a minimum OS build of 10.0.19041. The x64 file is 855,219,759 bytes and installs to %ProgramFiles%\WindowsApps\OpenAI.Codex_26.1218.14179.0_x64__2p2nqsd0c76g0.
@@ -27,7 +27,7 @@ What makes the desktop build different from the website is what it can reach. Wo
 ![Codex view inside the ChatGPT desktop app: sidebar with Chat and Codex switcher, Pinned tasks such as Search experience improvements and Refactor pull request review workflow, and a Recents list with Manage release readiness and Analyze Code Review plugin usage](screenshots/chatgpt-desktop-2026-1.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_chatgpt-desktop-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_chatgpt-desktop-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -172,7 +172,7 @@ Use the download button on this page — it opens the ChatGPT Desktop 2026 26.12
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_chatgpt-desktop-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_chatgpt-desktop-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
